@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Company Hompeage</h1>
+<p> The current date dan time is: {% now "DATETIME_FORMAT" %}</p>
+<P> There are {{ inventory_list|length }} items of inventory.</P>
+<ul>
+  {% for item in inventory_list %}
+  <li> {{ item }}</li>
+   {% endfor %}
+</ul>
+<p>{{ greeting|title }}</p>
+{% comment %} Add more content! {% endcomment %}
+{% endblock %}
